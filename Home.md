@@ -11,7 +11,7 @@ Download the .zip file, but **do not extract it**.
 
 As of **v2.6**, Gaffer should **automatically check for updates** and allow you to download and install the latest version right from within Blender.
 
-If you have version 2.5 or older, you need to first **remove the old version** before installing the new one. You can download the latest version from [your account page](https://blendermarket.com/account).
+If you have version 2.5 or older, you need to first **remove the old version** before installing the new one. You can download the latest version from [your account page](https://blendermarket.com/account) on the Blender Market.
 
 # Features
 
