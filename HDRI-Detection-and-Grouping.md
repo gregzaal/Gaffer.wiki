@@ -1,5 +1,3 @@
-# HDRI Detection and Grouping
-
 Gaffer's HDRI Handler attempts to figure out which HDR files are variations of the same image, such as different resolutions, blurred versions, etc. This allows you to have a clean list of HDRIs in Blender without any duplicates - you simply choose the HDRI you want, and then choose the resolution/variation.
 
 Grouping the files together can be tricky, since most photographers who create HDRIs have their own system of naming their files and it's impossible to detect and support every such system.
