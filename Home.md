@@ -15,11 +15,11 @@ If you have version 2.5 or older, you need to first **remove the old version** b
 
 # Features
 
-TODO: links
+These pages go into detail about specific buttons and options:
 
-- Light list
-- Tools
-- HDRI handler
+- [Light list](https://github.com/gregzaal/Gaffer/wiki/Light-List)
+- [Tools](https://github.com/gregzaal/Gaffer/wiki/Tools)
+- [HDRI handler](https://github.com/gregzaal/Gaffer/wiki/HDRI-Handler)
 
 # Support
 
