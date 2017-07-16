@@ -7,6 +7,8 @@ Download the .zip file, but **do not extract it**.
 3. You should now see the Gaffer add-on, so simply **check the box** to the right/left of the add-on name to enable it.
 4. To make sure the add-on stays enabled the next time you run Blender, click the **Save User Settings** button at the bottom left.
 
+Note: If the zip file has any `.` (full stop/period) characters in it other than the `.zip` at the end (e.g. `Gaffer-v3.0.1.zip`, it may not install correctly. If this is the case, first rename the zip file so that it has no additional `.` characters (e.g. to: `Gaffer-v301.zip`).
+
 # Updating
 
 As of **v2.6**, Gaffer should **automatically check for updates** and allow you to download and install the latest version right from within Blender.
