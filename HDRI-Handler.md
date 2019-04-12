@@ -30,21 +30,27 @@ Enable | This button (in the panel header) turns on/off the HDRI Handler. When y
 Search | Type in keywords to filter the HDRI list and find what you're looking for. The name and subfolder (if any) will match your search terms, as well as any tags that you have selected (see below).
 HDRI | The main big button for switching between HDRIs
 Left/Right arrows | Go to the previous/next HDRI in the list alphabetically. Will loop around to the other side of the list.
-Tags | Small button at the bottom left of the HDRI selector - use this to add and remove tags to the current HDRI.
+Save Settings | Small button at the top left of the HDRI selector - store the current HDRI settings as the default for this HDRI so that you can easily restore them later.
+Tags | Small button at the top right of the HDRI selector - use this to add and remove tags to the current HDRI.
+Reset | Small button at the bottom left of the HDRI selector - reset all HDRI settings to their defaults. Uses your saved defaults if they exist. Hold shift when clicking it to ignore your saved defaults and use factory defaults instead.
 Random | Small button at the bottom right of the HDRI selector - will change to a random HDRI.
 Variation/Resolution | If the current HDRI has multiple files associated with it, such as different resolutions or other versions, switch between them here.
+Left/Right arrows | Use the next/previous variation/resolution.
 Rotation | Rotate the HDRI around the Z-axis. If you need to use the X or Y axis to straighten the HDRI, you need to use the Node Editor.
 Brightness | How intense the lighting of the HDRI is. Measured in Exposure Values (EVs), so a value of `1` will double the light, `2` will be quadruple, etc.
 Contrast | A direct connection to the brightness/contrast node, making variations in light intensity and color stand out more.
 Saturation | `0` is black and white, `1` is no change, higher values make colors more colorful.
-Warmth | The white-balance of the image - lower values make it more blue, higher values more orange. A *Tint* slider is available in the Node Editor for adjusting green/purple balance.
-Clamp Brightness | Force the HDRI to be no brighter than this value, while retaining the colors. Use if you want to reduce the intensity of strong lights (e.g. the sun) but retain the intensity of weaker lights (e.g. the sky).
+Warmth | The white-balance of the image - lower values make it more blue, higher values more orange.
 Advanced | Toggle the more advanced options below.
 
 ## Advanced Options
 
 Button | Function
 ------ | --------
+Tint | Adjusts the green/purple color balance to help with white-balance.
+Clamp Brightness | Force the HDRI to be no brighter than this value, while retaining the colors. Use if you want to reduce the intensity of strong lights (e.g. the sun) but retain the intensity of weaker lights (e.g. the sky).
+Horizon Shift | Move the horizon of the HDRI down to get any trees/buildings/mountains out of view.
+Warp | Squash and stretch factor when using Horizon Shift. Adjust this if the sky looks unnatural after lowering the horizon.
 Brightness | Use the value to the right to control the brightness of the background separately from the lighting.
 Contrast | Use the value to the right to control the contrast of the background separately from the lighting.
 Saturation | Use the value to the right to control the saturation of the background separately from the lighting.
