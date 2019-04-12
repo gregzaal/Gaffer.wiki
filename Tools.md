@@ -4,13 +4,14 @@ The Tools panel consists of a number of features to help you aim, visualize and 
 
 Button | Function
 ------ | --------
-Selection at 3D cursor | Rotate all selected objects so that they are aiming at the 3D cursor.
-Selected at active | Rotate all selected objects (except the active object) to aim at the active object.
+Selected at 3D cursor | Rotate all selected objects so that they are pointing at the 3D cursor.
+Selected at active | Rotate all selected objects (except the active object) to point at the active object.
 Active at selected | Rotate the active object to aim at the average location of all the other selected objects.
+Active with 3D View | Aim the active object using the 3D View camera. Press Enter/Space or Left Click to confirm. Right Click or press Escape to cancel and restore the previous orientation.
 
 # Visualization
 
-## Radius
+## Show Radius
 
 Draw a circle around lamps in the 3D View using the lamps size as the circle radius.
 
@@ -25,7 +26,7 @@ Selected Only | Only show the radius for selected objects.
 Default Color | If Use Color is disabled, or an unsupported node is connected, this color is used.
 
 
-## Label
+## Show Label
 
 Show the names of lights in the 3D View.
 
