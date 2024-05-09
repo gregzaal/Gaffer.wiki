@@ -27,6 +27,9 @@ The progress bar will give some indication of how long this will take, but may b
 Button | Function
 ------ | --------
 Enable | This button (in the panel header) turns on/off the HDRI Handler. When you turn it on, it make a record of your current nodes or World color. When you turn it off, it restores the previous nodes or World color and deactivates the HDRI Handler nodes.
+Favorite | Marks the current HDRI as a favorite, to make it easier to find in the future.
+Filter Favorites | Filters the list of available HDRIs to just those which have been favorites.
+Folder | Filter the HDRI list to only those which are inside a specific folder or sub-folder. Useful if you already organize your HDRIs in the file system.
 Search | Type in keywords to filter the HDRI list and find what you're looking for. The name and subfolder (if any) will match your search terms, as well as any tags that you have selected (see below).
 HDRI | The main big button for switching between HDRIs
 Left/Right arrows | Go to the previous/next HDRI in the list alphabetically. Will loop around to the other side of the list.
@@ -47,10 +50,13 @@ Advanced | Toggle the more advanced options below.
 
 Button | Function
 ------ | --------
-Tint | Adjusts the green/purple color balance to help with white-balance.
+Purple/Green Tint | Adjusts the green/purple color balance to help with white-balance.
+Color blending mode | For the Color tint setting (described below), sets the blending mode for how the color is mixed in.
+Color tint | The selected color to blend with the HDRI. The Alpha value controls how strongly the color is mixed in using the selected blending mode.
 Clamp Brightness | Force the HDRI to be no brighter than this value, while retaining the colors. Use if you want to reduce the intensity of strong lights (e.g. the sun) but retain the intensity of weaker lights (e.g. the sky).
 Horizon Shift | Move the horizon of the HDRI down to get any trees/buildings/mountains out of view.
 Warp | Squash and stretch factor when using Horizon Shift. Adjust this if the sky looks unnatural after lowering the horizon.
+Rotation | Use the value to the right to rotate the background separately from the lighting.
 Brightness | Use the value to the right to control the brightness of the background separately from the lighting.
 Contrast | Use the value to the right to control the contrast of the background separately from the lighting.
 Saturation | Use the value to the right to control the saturation of the background separately from the lighting.
