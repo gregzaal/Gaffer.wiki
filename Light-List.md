@@ -28,7 +28,7 @@ Visibility | | Hide the light from both the viewport and the render with this to
 Select | | Select only this light and make it the active object.
 Solo | | Temporarily hide all other lights, allowing you to see the effect of this light alone. While in Solo mode, you can show other lights one at a time as well. When you exit Solo mode, your previous arrangement of light visibility will be restored.
 Type | | An icon showing the type of this light (Eg. area, sun, mesh…). Click this icon to change the type.
-Strength | | A slider for the power or intensity of the light. You can also manually choose a node in the Node Editor (properties region/"N-panel") to use for the strength slider. The first unconnected Value input socket will be chosen.
+Strength | | A slider for the power or intensity of the light. You can also manually choose a node in the Node Editor (properties region/"N-panel") to use for the strength slider. The first unconnected Value input socket will be chosen. The -/+ buttons decrease and increase the light power in increments, hold Shift for smaller increments, or Ctrl for larger ones.
 Color | | The color of the light, which can be the unconnected Emission shader color, or Blackbody Temperature, Wavelength, Image or RGB node if they are connected to the shader.
 Size | | The Virtual size of the lamp, determining the softness of the shadow and the falloff of the light across and around surfaces.
 Samples | Cycles Branched Path Tracing, or Blender Render | The number of iterations to calculate the shadow of the light, to reduce the noise it introduces.
