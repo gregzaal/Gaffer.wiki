@@ -9,7 +9,7 @@ Here is a list of all the buttons and options:
 
 Button | Function
 ------ | --------
-Refresh Light List | Whenever you add a new light, delete an old one, or rename any of them from outside this panel, you’ll need to refresh the list of lights. The reason this is not done automatically is because it would slow down your scene significantly.
+Refresh Light List | Generally the light list should update automatically, but if you find that a light is not present in the list, you can manually refresh it with this button. Automatic refreshing can be disabled in the preferences if you always want to refresh it manually.
 Visible Lights Only | Only show lights that are not hidden.
 Visible Collections Only | Only show lights that are in a collection that is not hidden.
 Show all Advanced | Expand the panels of all lights to show extra settings for each one.
@@ -23,7 +23,7 @@ Button | Context | Function
 ------ | ------- | --------
 Show Advanced | | Expand this light to show some extra less common settings
 Lamp name | | The name of the lamp
-Users | lights that have data with multiple users | The number of other objects which share the same data/material as this light.
+Users | lights that have data with multiple users | The number of other objects that share the same data/material as this light. Clicking the button copies the common object name to the data name (i.e. light data or material name) to the object names to help you keep track of which objects are using the same light data. Shift-clicking it does the opposite, renaming objects to match the data name.
 Visibility | | Hide the light from both the viewport and the render with this toggle.
 Select | | Select only this light and make it the active object.
 Solo | | Temporarily hide all other lights, allowing you to see the effect of this light alone. While in Solo mode, you can show other lights one at a time as well. When you exit Solo mode, your previous arrangement of light visibility will be restored.
